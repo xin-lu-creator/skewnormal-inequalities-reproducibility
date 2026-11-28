@@ -1,8 +1,7 @@
 # Source and archival provenance
 
-Software version: `1.0.0-submission`  
-Corresponding manuscript: `v1.6`  
-Local preparation date: `2026-11-28`
+Software version: `1.0.0-submission`
+Source snapshot: `2026-11-28`
 
 `COMMIT` is not included in this pre-publication Git source archive. The 40-character commit hash must be recorded from the actual online release tag, not invented, and must not be written into the same commit that it describes.
 

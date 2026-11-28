@@ -6,7 +6,7 @@
     }
   ],
   "title": "Reproducibility code for skew-normal location and coverage inequalities",
-  "description": "Source code and frozen numerical outputs for the manuscript \"Location Inequalities and the Empirical Rule for the Skew-Normal Distribution\" (manuscript v1.6). The software includes interval certificates, an independent directed-decimal arithmetic implementation, a certified two-standard-deviation counterexample, symbolic checks, Owen-T numerical cross-validation, coverage computations, and an exploratory AIS diagnostic. Third-party AIS observations are not redistributed; instructions are provided for obtaining them separately from the DAAG R package. The article and its supplementary PDF are not included.",
+  "description": "Source code and frozen numerical outputs for the manuscript \"Location Inequalities and the Empirical Rule for the Skew-Normal Distribution\". The software includes interval certificates, an independent directed-decimal arithmetic implementation, a certified two-standard-deviation counterexample, symbolic checks, Owen-T numerical cross-validation, coverage computations, and an exploratory AIS diagnostic. Third-party AIS observations are not redistributed; instructions are provided for obtaining them separately from the DAAG R package. The article and its supplementary PDF are not included.",
   "version": "1.0.0-submission",
   "access_right": "open",
   "license": "mit",
