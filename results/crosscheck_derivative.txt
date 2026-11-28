@@ -1,0 +1,7 @@
+      2: analytic=0.0041371757382791192  Owen-T difference=0.00413717573827911929  abs error=9.3868e-20
+   4.82: analytic=0.0000396297338660468874  Owen-T difference=0.0000396297338660468876  abs error=1.9045e-22
+   4.85: analytic=0.0000168531128017012841  Owen-T difference=0.0000168531128017012842  abs error=1.8087e-22
+ 4.8725: analytic=-6.01446288291507368e-9  Owen-T difference=-6.01446288291489994e-9  abs error=1.7374e-22
+   4.88: analytic=-5.58337549789296205e-6  Owen-T difference=-5.58337549789296188e-6  abs error=1.7138e-22
+      8: analytic=-0.000983761937690297596  Owen-T difference=-0.000983761937690297596  abs error=6.9753e-23
+PASSED: all independent Owen-T numerical checks (not a proof)

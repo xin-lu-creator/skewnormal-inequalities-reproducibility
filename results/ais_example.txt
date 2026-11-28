@@ -1,0 +1,30 @@
+pooled: n=202, Pearson median skewness=0.900232, moment skewness=0.765242
+fitted skew-normal shape (descriptive): 81.563682
+bootstrap percentile 95% interval (B=20000): [0.496 1.243]
+f: n=100, median skewness=-0.050010, moment skewness=0.354636
+m: n=102, median skewness=0.589585, moment skewness=1.550762
+Shape grid delta (n=202, R=40000 per shape):
+delta=0.00 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.10 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.20 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.30 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.40 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.50 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.60 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.70 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.80 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.90 positive-tail=0.00000 negative-shape-tail=0.00000
+delta=0.91 positive-tail=0.00003 negative-shape-tail=0.00000
+delta=0.92 positive-tail=0.00005 negative-shape-tail=0.00000
+delta=0.93 positive-tail=0.00010 negative-shape-tail=0.00000
+delta=0.94 positive-tail=0.00010 negative-shape-tail=0.00000
+delta=0.95 positive-tail=0.00025 negative-shape-tail=0.00000
+delta=0.96 positive-tail=0.00057 negative-shape-tail=0.00000
+delta=0.97 positive-tail=0.00135 negative-shape-tail=0.00000
+delta=0.98 positive-tail=0.00400 negative-shape-tail=0.00000
+delta=0.99 positive-tail=0.01093 negative-shape-tail=0.00000
+delta=1.00 positive-tail=0.02602 negative-shape-tail=0.00000
+positive-grid max: delta=1.00, tail=0.02602
+negative-grid max: delta=-0.10, tail=0.00000
+full signed-grid max tail=0.02602, MC SE at that grid point=0.00080
+Not a calibrated p-value; other shape values and multiplicity are not controlled.

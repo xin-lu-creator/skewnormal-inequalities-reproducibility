@@ -1,0 +1,13 @@
+# Python and R local files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.Rhistory
+# Generated output and locally acquired third-party input
+reproduced/
+data/ais.csv
+data/ais_source_local.csv
+*.log
+.DS_Store

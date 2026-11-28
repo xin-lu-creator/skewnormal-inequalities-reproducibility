@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the frozen release archived on Zenodo."
+type: software
+title: "Reproducibility code for skew-normal location and coverage inequalities"
+authors:
+  - family-names: Lu
+    given-names: Xin
+    affiliation: Iwate University
+version: "1.0.0-submission"
+license: MIT
+repository-code: "https://github.com/xin-lu-creator/skewnormal-inequalities-reproducibility"
+keywords:
+  - skew-normal distribution
+  - probability inequalities
+  - interval arithmetic
+  - one-standard-deviation coverage
+  - Pearson median skewness
+  - reproducibility

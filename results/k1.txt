@@ -1,0 +1,4 @@
+h''(0) (= kappa_1) exact: 0
+kappa_3 exact: 8*sqrt(2)*(-3 + pi)*exp(-1/2)/(3*pi**(5/2))  = 0.018514096726810387053
+closed form 16(pi-3)phi(1)/(3pi^2) = 0.018514096726810387053
+symbolic identities VERIFIED
